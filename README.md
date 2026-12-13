@@ -1,2 +1,2 @@
-# learning-plan
-Learn a fullstack devolopment
+# План обучения веб-разработки
+Обучаюсь  fullstack разработке по плану составленному ИИ
