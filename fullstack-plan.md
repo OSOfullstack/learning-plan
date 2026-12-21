@@ -17,13 +17,13 @@
 - [x] **Вт 15.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: как работает интернет, HTTP, DNS · 💻 Терминал: базовые команды
 - [x] **Ср 16.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: командная строка — навигация и файлы · 💻 Задачи на файлы и каталоги в терминале
 - [x] **Чт 17.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: переменные окружения и скрипты · 💻 Разбор HTTP-запросов через DevTools и curl
-- [ ] **Пт 18.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: установка окружения (Node.js, Git) · 💻 Настройка VS Code и расширений
-- [ ] **Сб 19.12** — Выходной
-- [ ] **Вс 20.12** — 🌅 Codewars 8 kyu ×2 · 📖 Выходной
+- [x] **Пт 18.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: установка окружения (Node.js, Git) · 💻 Настройка VS Code и расширений
+- [x] **Сб 19.12** — Выходной
+- [x] **Вс 20.12** — 🌅 Codewars 8 kyu ×2 · 📖 Выходной
 
 ### Неделя 2 (21.12–27.12)
 
-- [ ] **Пн 21.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: Git основы, коммиты · 💻 learngitbranching.js.org — первые уровни
+- [x] **Пн 21.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: Git основы, коммиты · 💻 learngitbranching.js.org — первые уровни
 - [ ] **Вт 22.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: ветки и слияния · 💻 learngitbranching.js.org — продолжение
 - [ ] **Ср 23.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: GitHub, удалённые репозитории · 💻 learngitbranching.js.org — до конца
 - [ ] **Чт 24.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: pull request и работа в команде · 💻 Создание репозитория-планера, README
