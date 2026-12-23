@@ -24,8 +24,8 @@
 ### Неделя 2 (21.12–27.12)
 
 - [x] **Пн 21.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: Git основы, коммиты · 💻 learngitbranching.js.org — первые уровни
-- [ ] **Вт 22.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: ветки и слияния · 💻 learngitbranching.js.org — продолжение
-- [ ] **Ср 23.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: GitHub, удалённые репозитории · 💻 learngitbranching.js.org — до конца
+- [x] **Вт 22.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: ветки и слияния · 💻 learngitbranching.js.org — продолжение
+- [x] **Ср 23.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: GitHub, удалённые репозитории · 💻 learngitbranching.js.org — до конца
 - [ ] **Чт 24.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: pull request и работа в команде · 💻 Создание репозитория-планера, README
 - [ ] **Пт 25.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: rebase и чистая история коммитов · 💻 Оформление README, первый коммит расписания
 - [ ] **Сб 26.12** — 🌅 Codewars 8 kyu ×2 · 📖 Odin: закрепление Git · 💻 Codewars: разбор чужих решений
